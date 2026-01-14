@@ -7,6 +7,7 @@ import org.springframework.web.bind.annotation.*;
 import com.harshitha.jobportal.entity.User;
 import com.harshitha.jobportal.service.UserService;
 
+@CrossOrigin(origins = "http://localhost:3000")
 @RestController
 @RequestMapping("/users")
 public class UserController {

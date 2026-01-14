@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.*;
 import com.harshitha.jobportal.entity.Job;
 import com.harshitha.jobportal.service.JobService;
 
+@CrossOrigin(origins = "http://localhost:3000")
 @RestController
 @RequestMapping("/jobs")
 public class JobController {
